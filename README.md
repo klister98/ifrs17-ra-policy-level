@@ -2,7 +2,7 @@
 
 A cost-of-capital risk adjustment (IFRS 17 para 37, B86–B92) for a book of 4,500 individual policyholders across three products, with a factor-method study. Python runs the projections; the Excel output shows every step, with the diversification, allocation and RA recursions as live formulas.
 
-> **Built with AI assistance** as a learning model. All data is synthetic: a 6% cost of capital, Solvency II-style stresses and a made-up book. Nothing here is any company's data or calibration.
+> **Built** as a learning model. All data is synthetic: a 6% cost of capital, Solvency II-style stresses and a made-up book. Nothing here is any company's data or calibration.
 
 ## The book
 
