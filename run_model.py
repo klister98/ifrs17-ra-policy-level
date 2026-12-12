@@ -1,6 +1,4 @@
-"""Run the policy-level RA model end to end and write the Excel output.
-
-    python run_model.py [output.xlsx]
+""" python run_model.py [output.xlsx]
 """
 from __future__ import annotations
 
